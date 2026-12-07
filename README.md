@@ -219,6 +219,7 @@
 | [0646-maximum-length-of-pair-chain](https://github.com/deveshmokhariya/Coding/tree/master/0646-maximum-length-of-pair-chain) |
 | [1382-balance-a-binary-search-tree](https://github.com/deveshmokhariya/Coding/tree/master/1382-balance-a-binary-search-tree) |
 | [1710-maximum-units-on-a-truck](https://github.com/deveshmokhariya/Coding/tree/master/1710-maximum-units-on-a-truck) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/deveshmokhariya/Coding/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## String
 |  |
 | ------- |
@@ -236,6 +237,7 @@
 | [0392-is-subsequence](https://github.com/deveshmokhariya/Coding/tree/master/0392-is-subsequence) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/deveshmokhariya/Coding/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0796-rotate-string](https://github.com/deveshmokhariya/Coding/tree/master/0796-rotate-string) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/deveshmokhariya/Coding/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2351-first-letter-to-appear-twice](https://github.com/deveshmokhariya/Coding/tree/master/2351-first-letter-to-appear-twice) |
 ## Trie
 |  |
@@ -255,6 +257,7 @@
 | [0392-is-subsequence](https://github.com/deveshmokhariya/Coding/tree/master/0392-is-subsequence) |
 | [0646-maximum-length-of-pair-chain](https://github.com/deveshmokhariya/Coding/tree/master/0646-maximum-length-of-pair-chain) |
 | [0918-maximum-sum-circular-subarray](https://github.com/deveshmokhariya/Coding/tree/master/0918-maximum-sum-circular-subarray) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/deveshmokhariya/Coding/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Enumeration
 |  |
 | ------- |
