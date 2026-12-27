@@ -239,6 +239,7 @@
 | [0796-rotate-string](https://github.com/deveshmokhariya/Coding/tree/master/0796-rotate-string) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/deveshmokhariya/Coding/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2351-first-letter-to-appear-twice](https://github.com/deveshmokhariya/Coding/tree/master/2351-first-letter-to-appear-twice) |
+| [3894-traffic-signal-color](https://github.com/deveshmokhariya/Coding/tree/master/3894-traffic-signal-color) |
 ## Trie
 |  |
 | ------- |
@@ -312,6 +313,7 @@
 | [1492-the-kth-factor-of-n](https://github.com/deveshmokhariya/Coding/tree/master/1492-the-kth-factor-of-n) |
 | [1512-number-of-good-pairs](https://github.com/deveshmokhariya/Coding/tree/master/1512-number-of-good-pairs) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/deveshmokhariya/Coding/tree/master/3345-smallest-divisible-digit-product-i) |
+| [3894-traffic-signal-color](https://github.com/deveshmokhariya/Coding/tree/master/3894-traffic-signal-color) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -326,6 +328,7 @@
 | [0867-transpose-matrix](https://github.com/deveshmokhariya/Coding/tree/master/0867-transpose-matrix) |
 | [1920-build-array-from-permutation](https://github.com/deveshmokhariya/Coding/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/deveshmokhariya/Coding/tree/master/1929-concatenation-of-array) |
+| [3894-traffic-signal-color](https://github.com/deveshmokhariya/Coding/tree/master/3894-traffic-signal-color) |
 ## Counting Sort
 |  |
 | ------- |
