@@ -78,6 +78,7 @@
 | [1932-merge-bsts-to-create-single-bst](https://github.com/deveshmokhariya/Coding/tree/master/1932-merge-bsts-to-create-single-bst) |
 | [2016-maximum-difference-between-increasing-elements](https://github.com/deveshmokhariya/Coding/tree/master/2016-maximum-difference-between-increasing-elements) |
 | [2150-find-all-lonely-numbers-in-the-array](https://github.com/deveshmokhariya/Coding/tree/master/2150-find-all-lonely-numbers-in-the-array) |
+| [2760-longest-even-odd-subarray-with-threshold](https://github.com/deveshmokhariya/Coding/tree/master/2760-longest-even-odd-subarray-with-threshold) |
 | [2765-longest-alternating-subarray](https://github.com/deveshmokhariya/Coding/tree/master/2765-longest-alternating-subarray) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/deveshmokhariya/Coding/tree/master/3005-count-elements-with-maximum-frequency) |
 | [3731-find-missing-elements](https://github.com/deveshmokhariya/Coding/tree/master/3731-find-missing-elements) |
@@ -291,6 +292,7 @@
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/deveshmokhariya/Coding/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0239-sliding-window-maximum](https://github.com/deveshmokhariya/Coding/tree/master/0239-sliding-window-maximum) |
+| [2760-longest-even-odd-subarray-with-threshold](https://github.com/deveshmokhariya/Coding/tree/master/2760-longest-even-odd-subarray-with-threshold) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
